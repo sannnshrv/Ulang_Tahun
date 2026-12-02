@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f1e8" />
+  <meta name="description" content="Sebuah halaman kecil berisi doa, kenangan, dan ucapan hangat untuk Rani." />
+  <title>Barakallah Fii Umrik, Rani ✦</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Layar pembuka -->
+  <div class="intro-screen" id="introScreen" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+    <div class="intro-ornament" aria-hidden="true">✳</div>
+    <p class="eyebrow">a little page, made with care</p>
+    <h1 id="introTitle">Untuk Rani,</h1>
+    <p class="intro-copy">ada doa dan cerita kecil yang ingin disampaikan hari ini.</p>
+    <button class="button button-dark" id="openPageButton" type="button">
+      Buka hadiah kecil <span aria-hidden="true">↗</span>
+    </button>
+    <span class="intro-bottom">made especially for you</span>
+  </div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Kembali ke awal">little<span>celebration</span><i>✳</i></a>
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      <a href="#memories">Kenangan</a>
+      <a href="#letter">Surat kecil</a>
+      <a href="#wish">Doa untukmu</a>
+    </nav>
+    <button class="music-button" id="musicButton" type="button" aria-pressed="false" aria-label="Putar musik latar">
+      <span class="music-icon" aria-hidden="true">♫</span>
+      <span id="musicLabel">Putar musik</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> today is all about you</p>
+        <h1>Barakallah<br /><em>Fii Umrik,</em><br /><span class="name-script">Rani.</span></h1>
+        <p class="hero-description">Semoga bertambahnya usia selalu menjadi jalan menuju lebih banyak kebaikan, ketenangan, dan hal-hal indah yang Allah siapkan.</p>
+        <a class="text-link" href="#memories">Mari lihat cerita kecil kita <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi kartu ucapan ulang tahun">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-sun">✳</div>
+        <div class="hero-card">
+          <span class="card-topline">A NOTE FOR YOU</span>
+          <div class="card-flower" aria-hidden="true">✿</div>
+          <p class="card-message">May your days<br />be filled with<br /><em>barakah &amp; joy.</em></p>
+          <span class="card-year">WITH LOVE, ALWAYS</span>
+        </div>
+        <span class="floating-star star-one" aria-hidden="true">✦</span>
+        <span class="floating-star star-two" aria-hidden="true">✧</span>
+        <span class="floating-note">a day worth celebrating</span>
+      </div>
+      <div class="hero-bottom-note"><span>01</span><span class="note-rule"></span><span>SEBUAH PERAYAAN KECIL</span></div>
+    </section>
+
+    <section class="intro-quote">
+      <div class="quote-mark" aria-hidden="true">“</div>
+      <p>Hari ini bukan hanya tentang bertambahnya usia,<br class="desktop-only" /> tetapi juga tentang <em>segala hal baik</em> yang sedang bertumbuh.</p>
+      <span>— a little reminder for you</span>
+    </section>
+
+    <section class="memories section-wrap" id="memories">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">little moments, big memories</p>
+          <h2>Potongan cerita<br /><em>yang berharga.</em></h2>
+        </div>
+        <p class="section-aside">Beberapa momen mungkin sederhana,<br />tetapi selalu punya tempat tersendiri.</p>
+      </div>
+
+      <div class="memory-grid">
+        <button class="memory-card memory-large" type="button" data-image="assets/foto-1.svg" data-caption="Momen pertama — ganti dengan cerita kalian." aria-label="Lihat foto kenangan pertama">
+          <span class="memory-image"><img src="assets/foto-1.svg" alt="Placeholder foto kenangan pertama" /></span>
+          <span class="memory-caption"><span>01 / THE MOMENT</span><span class="caption-arrow">↗</span></span>
+        </button>
+        <button class="memory-card memory-small memory-offset" type="button" data-image="assets/foto-2.svg" data-caption="Momen kedua — ganti dengan cerita kalian." aria-label="Lihat foto kenangan kedua">
+          <span class="memory-image"><img src="assets/foto-2.svg" alt="Placeholder foto kenangan kedua" /></span>
+          <span class="memory-caption"><span>02 / THE LAUGHTER</span><span class="caption-arrow">↗</span></span>
+        </button>
+        <button class="memory-card memory-small" type="button" data-image="assets/foto-3.svg" data-caption="Momen ketiga — ganti dengan cerita kalian." aria-label="Lihat foto kenangan ketiga">
+          <span class="memory-image"><img src="assets/foto-3.svg" alt="Placeholder foto kenangan ketiga" /></span>
+          <span class="memory-caption"><span>03 / THE LITTLE THINGS</span><span class="caption-arrow">↗</span></span>
+        </button>
+      </div>
+      <p class="edit-hint"><span aria-hidden="true">✳</span> Foto di atas masih contoh. Ganti dengan foto kenangan kalian di folder <code>assets</code>.</p>
+    </section>
+
+    <section class="letter-section" id="letter">
+      <div class="letter-deco deco-left" aria-hidden="true">✳</div>
+      <div class="letter-inner">
+        <p class="eyebrow">a letter, from the heart</p>
+        <h2>Ada sedikit<br /><em>yang ingin kusampaikan.</em></h2>
+        <p class="letter-teaser">Tidak harus panjang untuk menjadi berarti. Beberapa hal cukup disampaikan dengan tulus.</p>
+        <button class="button button-light" id="letterButton" type="button" aria-expanded="false" aria-controls="letterContent">Buka suratnya <span aria-hidden="true">↗</span></button>
+        <article class="letter-paper" id="letterContent" hidden>
+          <div class="letter-paper-top"><span>DEAR RANI,</span><span>✳</span></div>
+          <p>Barakallah fii umrik, Rani.</p>
+          <p>Di hari istimewamu ini, semoga Allah selalu melimpahkan keberkahan dalam setiap langkahmu. Semoga hati yang baik ini senantiasa dijaga, urusanmu dimudahkan, rezekimu dilapangkan, dan setiap doa yang kamu simpan menemukan jalan terbaik untuk dikabulkan.</p>
+          <p>Terima kasih sudah menjadi sahabat dengan segala cerita, tawa, dan hal-hal sederhana yang membuat perjalanan terasa lebih berwarna. Semoga kamu tidak pernah kehabisan alasan untuk bersyukur, bertumbuh, dan bahagia.</p>
+          <p>Teruslah menjadi Rani yang hangat. Tidak perlu terburu-buru menjadi siapa-siapa; semoga setiap proses membawamu semakin dekat dengan versi terbaik dirimu.</p>
+          <p class="letter-sign">Dengan doa baik,<br /><em>sahabatmu.</em></p>
+          <span class="letter-seal" aria-hidden="true">✿</span>
+        </article>
+      </div>
+      <div class="letter-deco deco-right" aria-hidden="true">✧</div>
+    </section>
+
+    <section class="wish-section section-wrap" id="wish">
+      <div class="wish-copy">
+        <p class="eyebrow">one more little surprise</p>
+        <h2>Make a wish,<br /><em>Rani.</em></h2>
+        <p>Tarik napas sebentar, simpan satu harapan baik, lalu buka kejutan kecil ini.</p>
+        <button class="button button-dark" id="surpriseButton" type="button">Buka kejutan <span aria-hidden="true">✦</span></button>
+      </div>
+      <div class="cake-scene" aria-label="Ilustrasi kue ulang tahun">
+        <div class="cake-spark spark-a">✦</div><div class="cake-spark spark-b">✧</div>
+        <div class="candle"><span class="flame"></span></div>
+        <div class="cake-top"></div>
+        <div class="cake-body"><span class="cake-drip drip-one"></span><span class="cake-drip drip-two"></span><span class="cake-drip drip-three"></span></div>
+        <div class="cake-plate"></div>
+        <span class="cake-label">a wish for you</span>
+      </div>
+      <div class="surprise-message" id="surpriseMessage" role="status" aria-live="polite" hidden>
+        <span class="surprise-spark">✧</span>
+        <h3>Aamiin, ya Rabb.</h3>
+        <p>Semoga satu per satu harapan baikmu menemukan jalannya. Semoga hidupmu dipenuhi keberkahan, orang-orang tulus, dan alasan untuk tersenyum.</p>
+        <span class="surprise-sign">Barakallah fii umrik, Rani ♡</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-flower" aria-hidden="true">✿</span>
+    <p>made with care, just for <em>Rani</em>.</p>
+    <span class="footer-small">A LITTLE CELEBRATION · 2026</span>
+  </footer>
+
+  <!-- Lightbox foto -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Tutup foto">×</button>
+    <img id="lightboxImage" src="" alt="Foto kenangan ukuran besar" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="assets/musik.mp3" type="audio/mpeg" />
+  </audio>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+</body>
+</html>

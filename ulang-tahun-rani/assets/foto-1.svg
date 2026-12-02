@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 840">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d8cdbc"/><stop offset="1" stop-color="#aab7a5"/></linearGradient></defs>
+  <rect width="800" height="840" fill="url(#g)"/><circle cx="630" cy="145" r="160" fill="#f4ead9" opacity=".42"/><path d="M0 660Q180 480 360 660T800 610V840H0Z" fill="#536c5a" opacity=".35"/>
+  <g fill="none" stroke="#f8f2e6" stroke-width="3" opacity=".75"><circle cx="400" cy="365" r="90"/><path d="M400 240v250M275 365h250M312 277l176 176M488 277 312 453"/></g>
+  <text x="400" y="555" fill="#344b3d" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-style="italic">Your memory goes here</text>
+  <text x="400" y="605" fill="#536457" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">PHOTO 01</text>
+</svg>
