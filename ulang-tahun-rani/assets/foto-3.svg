@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 920">
-  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#c9cfbc"/><stop offset="1" stop-color="#e8dec8"/></linearGradient></defs>
-  <rect width="800" height="920" fill="url(#g)"/><circle cx="570" cy="230" r="180" fill="#f7f1e4" opacity=".48"/><path d="M0 690Q180 590 330 690T800 650V920H0Z" fill="#6b8069" opacity=".35"/>
-  <g transform="translate(400 370)" fill="none" stroke="#63745f" stroke-width="7"><path d="M0-125C-120-80-120 80 0 125 120 80 120-80 0-125Z"/><path d="M-125 0C-80-120 80-120 125 0 80 120-80 120-125 0Z"/><circle r="25" fill="#f7f1e4"/></g>
-  <text x="400" y="590" fill="#435847" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-style="italic">The little things</text>
-  <text x="400" y="640" fill="#63745f" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">PHOTO 03</text>
-</svg>
